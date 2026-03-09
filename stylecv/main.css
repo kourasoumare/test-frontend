@@ -1,0 +1,253 @@
+body {
+    font-family: 'Times New Roman ', 'serif';
+   font-size: 30px;
+    margin: 0;
+    padding: 0;
+    /*background-color:  #e8dbcc;*/
+    color: #3C0E18;
+    background-image: url("../imagecv/back.jpeg");
+    background-size: cover;
+    
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    
+}
+.hero-text {
+    max-width: 1000px;
+  
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   padding: 60px;
+   ;
+}
+.hero-image img{
+    width: 200px;
+    max-width: 100%;
+    border-radius: 50%;
+    box-shadow: 10px 10px 10px #3C0E18;
+    border: 3px solid #3C0E18;
+}
+.hero-text h1{
+    font-family: 'Brush Script MT', 'cursif';
+    font-size: 30px;
+    margin: 0 0 15px 0;
+    color: #3C0E18;
+   
+}
+.hero-text p{
+    font-size: 18px;
+    margin: 0 0 10px 0;
+    color: #3C0E1;
+}
+.competences{
+    padding: 60;
+    color: #e8dbcc;
+}
+.competences h2{
+    background-color: #462506;
+    font-size: 30px;
+    margin: 40px 0 20px 0;
+    text-align: center;
+    text-decoration: underline;
+    font-family: 'Brush Script MT', 'cursif';
+      border-radius: 40px
+      
+}
+.badge {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+     gap: 10px;
+    ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+.span {
+    border: 2px solid #462506;
+   text-align: center;
+   color: #462506;
+   border: 2px solid #462506;
+  border-radius: 15px;
+  box-shadow: 5px 5px 5px #462506;
+   padding: 10px;
+   margin: 5px;
+   background-color: #e8dbcc;
+   
+
+}
+
+
+.span:hover {
+    background-color: #e8dbcc;
+    color: #462506;
+    border-color: #462506;
+    box-shadow: 5px 5px 5px #e8dbcc;
+    transition: all 0.5s ease;
+}
+
+.info{
+    display: flex;
+    gap: 40px;
+    padding: 60px;
+    margin: 30px ;
+    border-radius: 12px;
+    
+}
+.div{
+    background-color: #e8dbcc;
+    background-image: url("../imagecv/back.jpeg");
+    padding: 20px;
+    flex: 1;
+    border-style: groove;
+     border-color: #462506;
+     border-width: 3px;
+     box-shadow: 0px 16px 35px #462506;
+     border-radius: 50%;
+}
+.div h2{
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #3C0E18;
+     font-family: 'Brush Script MT', 'cursif';
+     text-decoration: underline;
+        text-align: center;
+}
+.div li::marker {
+    color: #3C0E18;
+    text-align: center;
+    
+}
+.div ul {
+    text-align: center;
+    list-style-type: none;
+
+    
+}
+.projet{
+    background-color:  #a19379;
+    padding: 60px;
+    margin: 30px ;
+    border-radius: 12px;
+}
+.projet h2{
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #3C0E18;
+     font-family: 'Brush Script MT', 'cursif';
+     text-decoration: underline;
+     text-align: center;
+}
+.projet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    ;
+    
+}
+.projet-card {
+    background-color: #a19379;
+  
+    margin: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 16px 35px #462506;
+}
+.projet-card img{
+    width: 100%;
+    height: 350px;
+    align-self: auto;
+     object-fit: cover;
+    border-radius: 10px;
+
+}
+.projet-card h3{
+    
+}
+.projet-card p{
+        padding: 10px;
+        font-size: 18px;
+        color: #3C0E18;
+    
+}
+button{
+    background-color: #462506;
+    color: #e8dbcc;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #3C0E18;
+    color: #e8dbcc;
+    box-shadow: 0px 4px 15px #462506;
+    cursor: pointer;
+}
+button{
+    box-shadow: 0px 4px 10px #462506;
+}
+.profile-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #462506;
+    box-shadow: 0px 4px 10px #462506;
+}
+#selectskill{
+    text-align: center;
+    font-size: 60px;
+    color: #3C0E18;
+    font-family: 'Brush Script MT', 'cursif';
+}
+.span.selected {
+    background-color: #462506;
+    color: #e8dbcc;
+}
+.contact{
+    padding: 60px;
+    color: #3C0E18;
+    background-color:  #a19379;
+    border-radius: 12px;
+
+}
+.contact h2{
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #e8dbcc;
+     font-family: 'Brush Script MT', 'cursif';
+     text-decoration: underline;
+     text-align: center;
+}
+.contact label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+.sendemail{
+    background-color: #462506;
+    color: #e8dbcc;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    font-size: 16px;
+}
+textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #e8dbcc;
+    font-size: 16px;
+    resize: vertical;
+}
